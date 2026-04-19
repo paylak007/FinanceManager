@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/pb_input_fragment_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="#F5F5F5">
+
+    <TextView
+        android:id="@+id/pb_tv_input_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="ფინანსების შეყვანა"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#1A237E"
+        android:paddingBottom="8dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <View
+        android:id="@+id/pb_divider_input"
+        android:layout_width="0dp"
+        android:layout_height="2dp"
+        android:background="#3F51B5"
+        android:layout_marginTop="8dp"
+        app:layout_constraintTop_toBottomOf="@id/pb_tv_input_title"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Salary -->
+    <TextView
+        android:id="@+id/pb_label_salary"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="ხელფასი (₾)"
+        android:textSize="15sp"
+        android:textColor="#37474F"
+        android:textStyle="bold"
+        android:layout_marginTop="28dp"
+        app:layout_constraintTop_toBottomOf="@id/pb_divider_input"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <EditText
+        android:id="@+id/pb_edit_salary"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="შეიყვანეთ ხელფასი"
+        android:inputType="numberDecimal"
+        android:backgroundTint="#3F51B5"
+        android:padding="12dp"
+        android:textSize="16sp"
+        android:layout_marginTop="6dp"
+        app:layout_constraintTop_toBottomOf="@id/pb_label_salary"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Rent -->
+    <TextView
+        android:id="@+id/pb_label_rent"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="ქირა (₾)"
+        android:textSize="15sp"
+        android:textColor="#37474F"
+        android:textStyle="bold"
+        android:layout_marginTop="20dp"
+        app:layout_constraintTop_toBottomOf="@id/pb_edit_salary"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <EditText
+        android:id="@+id/pb_edit_rent"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="შეიყვანეთ ქირა"
+        android:inputType="numberDecimal"
+        android:backgroundTint="#3F51B5"
+        android:padding="12dp"
+        android:textSize="16sp"
+        android:layout_marginTop="6dp"
+        app:layout_constraintTop_toBottomOf="@id/pb_label_rent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Food -->
+    <TextView
+        android:id="@+id/pb_label_food"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="კვება (₾)"
+        android:textSize="15sp"
+        android:textColor="#37474F"
+        android:textStyle="bold"
+        android:layout_marginTop="20dp"
+        app:layout_constraintTop_toBottomOf="@id/pb_edit_rent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <EditText
+        android:id="@+id/pb_edit_food"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="შეიყვანეთ კვების ხარჯი"
+        android:inputType="numberDecimal"
+        android:backgroundTint="#3F51B5"
+        android:padding="12dp"
+        android:textSize="16sp"
+        android:layout_marginTop="6dp"
+        app:layout_constraintTop_toBottomOf="@id/pb_label_food"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Calculate Button -->
+    <Button
+        android:id="@+id/pb_btn_calculate"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="გამოთვლა"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#3F51B5"
+        android:layout_marginTop="36dp"
+        android:paddingTop="14dp"
+        android:paddingBottom="14dp"
+        app:layout_constraintTop_toBottomOf="@id/pb_edit_food"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
